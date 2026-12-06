@@ -1,2 +1,3 @@
-# Newfoundland-and-Labrador-Salary-Calculator-
+# [Newfoundland-and-Labrador-Salary-Calculator-](https://ernexstrategies.com/newfoundland-and-labrador-salary-calculator/)
 Newfoundland and Labrador Salary Calculator – Calculate Your Take-Home Pay
+Planning your finances in Newfoundland and Labrador? Knowing your actual take-home pay is essential when managing monthly expenses, comparing job offers, saving for retirement or planning a household budget. Our Newfoundland and Labrador Salary Calculator helps you estimate your net income after federal income tax, provincial income tax, Canada Pension Plan (CPP), CPP2 and Employment Insurance (EI) deductions.
